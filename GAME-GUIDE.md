@@ -43,6 +43,8 @@ south** and show your ticket.
 
 ## 3. Magic Island
 
+![Map of Magic Island with the names of the places](website-assets/maps/island-labeled.png)
+
 The gym is the big purple tower, but the **guide at the door won't let you in yet**. Eldrin's oldest student, Aldous, is stuck in
 the Sea Cave, and Eldrin hasn't come back from the lighthouse.
 
@@ -53,6 +55,8 @@ Worth doing first:
 - **Rare Candies** are hidden all over the island. Look behind buildings and talk to kids.
 
 ## 4. The lighthouse
+
+![Mew next to Red in the lamp room](website-assets/guide/08-mew-in-the-lamp.png)
 
 It's in the **east**. **Oswin** on the ground floor gives you **Surf**. Then climb to the top and read Eldrin's pages on the way.
 
@@ -77,6 +81,8 @@ roll home.
 2. Push the **lower right** boulder one step left.
 3. Push the **upper** boulder one step left, out of the way.
 4. Stand where it was and push the boulder below you **straight down, three steps**, onto the round plate. The gate opens.
+
+![The boulder hall with numbered arrows](website-assets/maps/answer-boulders.png)
 
 Before you go: Rock Smash the cracked rock in this hall. **Shadow Ball** is behind it, one of the best moves for what's coming.
 </details>
@@ -106,6 +112,8 @@ new ladder takes you straight out.
 
 ## 6. The tower: Eldrin's gym
 
+![Wind arrows on the first floor](website-assets/guide/17-tower-wind.png)
+
 Heal, then talk to the guide. The door is open.
 
 | Floor | The puzzle | Who's there |
@@ -125,6 +133,8 @@ Heal, then talk to the guide. The door is open.
 </details>
 
 ## 7. Eldrin
+
+![Eldrin sends out Mewtwo](website-assets/guide/24-eldrin-mewtwo.png)
 
 | Eldrin's team | |
 |---|---|
