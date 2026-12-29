@@ -1,0 +1,17 @@
+MAGIC ISLAND v1.0, a Pokemon FireRed ROM hack by Eldrin Studios (patch only)
+
+BEFORE: your own Pokemon FireRed, English (USA), version 1.0
+  size     16,777,216 bytes
+  CRC32    DD88761C
+  SHA-1    41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc
+
+THE PATCH: magic-island-v1.0.bps
+  size     690,784 bytes
+  SHA-256  e3046d1279f4eeb5ab71c74826768ec8ff54e58266c4cedad6f2cb889227906a
+
+AFTER: the patched game
+  size     16,777,216 bytes
+  CRC32    FBBBC0FA
+  SHA-1    8d46d6936a9d2dd8566dd9dbf27291235c095a59
+
+Not for FireRed version 1.1 (SHA-1 starts with dd5945db), LeafGreen, or other languages.

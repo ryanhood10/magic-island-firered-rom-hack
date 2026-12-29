@@ -1,0 +1,8 @@
+# Never a game file in here
+*.gba
+*.sav
+*.ss*
+*.srm
+*.zip
+*.7z
+.DS_Store
